@@ -108,7 +108,6 @@ I have a strong passion for **Client-Side Processing (CSP)** and **Edge Computin
 
 **Open to collaboration | Consultations | AI Agent Workflows | Full-Stack Projects** 🚀
 
-<sub>⭐ If you found this profile interesting, please consider leaving a star!</sub>
 
 </div>
 
